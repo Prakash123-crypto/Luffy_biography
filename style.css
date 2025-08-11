@@ -1,0 +1,14 @@
+/* <style> */
+body{
+    /* color: red; */
+    background-color: linear-gradient(black,gray,white);
+}
+.heading1{
+    background-color: rgb(167, 255, 79);
+    color: blue;
+    box-shadow: 5px 5px 5px black;
+    text-shadow: 3px 3px 4px black;
+}
+img{
+    opacity: 1.5;
+}
